@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "devDependencies": {
+    "foreman": "^3.0.1"
+  },
+  "scripts": {
+    "start": "npx foreman start"
+  }
+}
